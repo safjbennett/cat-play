@@ -1,0 +1,10 @@
+{
+  "name": "cat-play",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A fullscreen cat-entertainment web app for iPhone/iPad.",
+  "scripts": {
+    "dev": "npx serve .",
+    "deploy": "npx vercel --prod"
+  }
+}

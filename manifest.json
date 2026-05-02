@@ -1,0 +1,10 @@
+{
+  "name": "Cat Play",
+  "short_name": "Cat Play",
+  "description": "Mice, birds, bugs, and a laser dot — for your cat to chase.",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#0d1a0d",
+  "theme_color": "#1a2d1a"
+}
